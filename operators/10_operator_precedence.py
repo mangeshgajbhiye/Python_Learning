@@ -19,5 +19,8 @@ print(100 + 5 * 3)
 # == != > >= < <=
 # is ,is not, in , not in
 # not --> logical NOT
-# and     AND
-# or      OR
+# and -->    AND
+# or  -->    OR
+
+# If two operators have the same precedence, the expression is evaluated from left to right.
+print(5+4-7+3)
